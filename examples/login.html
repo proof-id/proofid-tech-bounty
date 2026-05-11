@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ProofID Login</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="auth-shell">
+      <section class="auth-panel" aria-labelledby="login-title">
+        <p class="eyebrow">ProofID example</p>
+        <h1 id="login-title">Log in with ProofID</h1>
+        <form id="login-form" class="auth-form">
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required placeholder="ada@example.com">
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <button type="submit">Log in</button>
+        </form>
+        <pre id="login-result" class="result" aria-live="polite"></pre>
+        <p class="switch-link">Need an account? <a href="./register.html">Register</a></p>
+      </section>
+    </main>
+    <script src="./js/proofid-client.js"></script>
+    <script src="./js/login.js"></script>
+  </body>
+</html>
