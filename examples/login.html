@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ProofID Login</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="auth-shell">
+      <section class="auth-panel" aria-labelledby="login-title">
+        <p class="eyebrow">ProofID</p>
+        <h1 id="login-title">Sign in</h1>
+
+        <form id="login-form" class="auth-form" novalidate>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+
+          <label>
+            Password
+            <input
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
+          </label>
+
+          <label class="check-row">
+            <input name="remember" type="checkbox" />
+            <span>Keep me signed in</span>
+          </label>
+
+          <button id="login-submit" type="submit">Login</button>
+        </form>
+
+        <p id="login-status" class="status" role="status" aria-live="polite"></p>
+
+        <a id="register-link" class="text-link" href="./register.html">Create an account</a>
+      </section>
+    </main>
+
+    <script src="./js/mock-proofid-sdk.js"></script>
+    <script src="./js/proofid-sdk-adapter.js"></script>
+    <script src="./js/form-utils.js"></script>
+    <script src="./js/mock-mode-links.js"></script>
+    <script src="./js/login.js"></script>
+  </body>
+</html>
